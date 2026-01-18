@@ -1,0 +1,16 @@
+streamlit
+python-dotenv
+groq
+requests
+
+# Google Drive API
+google-api-python-client
+google-auth
+google-auth-oauthlib
+
+# File reading
+PyPDF2
+python-docx
+assemblyai
+pandas
+openpyxl
